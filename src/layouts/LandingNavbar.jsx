@@ -1,0 +1,34 @@
+import Nav from "react-bootstrap/Nav";
+import Navbar from "react-bootstrap/Navbar";
+import Button from "react-bootstrap/Button";
+import { NavLink } from "react-router-dom";
+
+export default function LandingNavbar() {
+  return (
+    <Navbar
+      collapseOnSelect
+      expand="lg"
+      bg="dark"
+      data-bs-theme="dark"
+      className="px-5 fs-6"
+    >
+      <Navbar.Brand>
+        <NavLink to={"/"} className="text-decoration-none nav-link">
+          Odyssey
+        </NavLink>
+      </Navbar.Brand>
+      <Navbar.Toggle aria-controls="responsive-navbar-nav" />
+      <Navbar.Collapse id="responsive-navbar-nav">
+        <Nav className="ms-auto">
+          <Button
+            variant="light"
+            href="/signup"
+            className="text-decoration-none"
+          >
+            Login
+          </Button>
+        </Nav>
+      </Navbar.Collapse>
+    </Navbar>
+  );
+}

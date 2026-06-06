@@ -1,0 +1,128 @@
+.rcb-toggle-button {
+    border-color: white!important;
+    border: none!important;
+    background-image: url("../assets/chat-dots-fill.svg")!important;
+    background-repeat: no-repeat!important;
+    background-position: center!important;
+    background-size: 80%!important;
+    fill: white!important;
+    background-color: white!important;
+}
+
+.rcb-toggle-icon {
+    background-size: 60%;
+    display: none;
+}
+
+.rcb-chat-window {
+  width: 35%;
+}
+
+
+  .search-sources, .search-suggestions {
+    color: #fff;
+    background-color: #2a2a2a;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.3);
+    margin: 0;
+    height: 150px;
+    display: flex;
+    flex-direction: column; /* Align items vertically */
+    justify-content: flex-start; /* Align to the top */ /* Or center, or space-between, etc. */
+  }
+
+  .search-sources ul {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .search-sources li {
+    display: flex;
+  }
+ 
+  .search-sources a {
+    color:  #93c5fd;
+    text-decoration: none;
+  }
+
+  .search-sources a:hover {
+    text-decoration: underline;
+  }
+
+  .suggestionsContainer {
+    align-items: center;  
+    border-radius: 8px;  
+    display: flex;  
+    font-family: Google Sans, Roboto, sans-serif;  
+    line-height: 15px;  
+    flex-wrap: nowrap;
+  }
+
+
+  .carousel .chip:hover {
+    background-color: #444;
+    color: #fff;
+  }
+  
+  .chip {
+    display: inline-block;
+ 
+    border: solid 1px;
+    border-radius: 16px;
+    min-width: 14px;
+    padding: 5px 16px;
+    text-align: center;
+    user-select: none;
+    margin: 0 8px;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #2c2c2c;
+    border-color: #3c4043;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .search-sources strong, .search-suggestions strong {
+    display: inline-block;
+  }
+
+  .chip:hover {
+    background-color: #353536;
+  }
+  
+  .carousel {  
+    overflow: auto;  
+    scrollbar-width: none;  
+    white-space: nowrap;  
+    margin-right: -12px;
+  }
+
+  .headline {
+    display: inline-block;
+    align-items: center;
+    margin-right: 2px;
+  }
+
+  .headline svg {
+    display: block; /* Or inline-block or inline-flex as needed */
+    margin: 0;
+    padding: 0;
+  }
+
+
+  @media screen and (min-width: 768px) and (max-width: 1024px) {
+    .rcb-chat-window {
+      width: 75%;
+    }
+  }
+
+
+  @media screen and (max-width: 768px) {
+    .rcb-chat-window {
+      height: 75%;
+      width: 95%;
+    }
+  }
+  

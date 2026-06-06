@@ -1,0 +1,40 @@
+.flight {
+    font-size: x-large;
+    margin-bottom: 0;
+}
+
+.dateTime {
+    margin-top: 0;
+    font-size: large;
+}
+
+.duration {
+    font-size: small;
+}
+
+.flightCol {
+    border-right: 1px solid var(--bs-card-border-color);
+}
+
+.card {
+    width: 100%;
+}
+
+.dealBtn:visited {
+    color: var(--bs-btn-color);
+}
+
+@media (max-width: 768px) {
+    .flightCol {
+        border-right: none;
+    }
+    
+    .flightCol {
+        border-bottom: 1px solid var(--bs-card-border-color);
+    }
+
+    .card {
+        width: 85%;
+        margin: 0 auto;
+    }
+}

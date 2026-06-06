@@ -1,0 +1,13 @@
+.accordion-item {
+    border: none;
+    border-bottom: 1px solid var(--bs-gray-400);
+}
+
+.accordion-header:hover{
+    text-decoration: underline;
+}
+
+.collapse-arrow.collapsed svg{
+    transform: rotate(-90deg);
+    transition: transform 0.3s ease-in-out;
+}

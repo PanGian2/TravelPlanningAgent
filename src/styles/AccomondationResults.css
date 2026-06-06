@@ -1,0 +1,14 @@
+.info:hover {
+    scale: 1.05;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.dealBtn:visited {
+    color: var(--bs-btn-color);
+}
+
+/* .info {
+    border-bottom: 1px solid var(--bs-card-border-color);
+    padding: 10px;
+} */
